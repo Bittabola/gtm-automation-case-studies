@@ -1,0 +1,37 @@
+{
+  "requestId": "synthetic-request",
+  "records": { "totalRecords": 1, "currentPageSize": 1, "currentPageNumber": 0 },
+  "callTranscripts": [
+    {
+      "callId": "7782342274025937895",
+      "transcript": [
+        {
+          "speakerId": "6432345678555530067",
+          "topic": "Small Talk",
+          "sentences": [
+            { "start": 1200, "end": 4100, "text": "How's the weather on your side?" },
+            { "start": 4300, "end": 6900, "text": "Snowing again, of course." }
+          ]
+        },
+        {
+          "speakerId": "6432345678555530067",
+          "topic": "Call Setup",
+          "sentences": [
+            { "start": 61000, "end": 66500, "text": " We run recognition through a spreadsheet today. " },
+            { "start": 66800, "end": 70250, "text": "Managers forget to update it." }
+          ]
+        },
+        {
+          "speakerId": "1152331045553371110",
+          "topic": null,
+          "sentences": [{ "start": 3725000, "end": 3731999, "text": "What does your approval process look like?" }]
+        },
+        {
+          "speakerId": "6432345678555530067",
+          "topic": "Pricing",
+          "sentences": [{ "start": 3732000, "end": 3733000, "text": "   " }]
+        }
+      ]
+    }
+  ]
+}

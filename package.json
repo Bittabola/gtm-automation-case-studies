@@ -1,0 +1,19 @@
+{
+  "name": "gtm-automation-case-studies",
+  "version": "1.0.0",
+  "description": "Production GTM automations I built, as typed and tested TypeScript with technical specs: Gong → LLM → Salesforce call notes, and HubSpot AI-agent contact enrichment.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
